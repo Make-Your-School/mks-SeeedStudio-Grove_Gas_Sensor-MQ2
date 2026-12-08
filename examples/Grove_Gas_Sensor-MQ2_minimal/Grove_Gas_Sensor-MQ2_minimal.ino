@@ -27,8 +27,8 @@ void loop() {
     // rechne den Messwert in eine Spannung um
     float spannung = messwert / 1024.0 * maximalSpannung;
 
-    Serial.print("Spannung: ");
-    Serial.print(spannung);
-    Serial.println(" V");
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Spannung_V:");
+    Serial.println(spannung);
     delay(wartezeit);
 }
