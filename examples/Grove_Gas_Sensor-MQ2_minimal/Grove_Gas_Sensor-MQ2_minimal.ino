@@ -1,3 +1,5 @@
+// minimal Beispiel für den Gas Sensor MQ2.
+// für eine Anleitung schaue in die readme.md Datei.
 
 void setup() {
     Serial.begin(9600);
