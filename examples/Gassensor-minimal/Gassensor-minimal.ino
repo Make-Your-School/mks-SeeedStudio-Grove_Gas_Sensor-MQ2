@@ -1,5 +1,6 @@
 // minimal Beispiel für den Gas Sensor MQ2.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Gas_Sensor-MQ2
 
 // Pin, an dem der Gas Sensor angeschlossen ist
 const int sensorPin = A0;
