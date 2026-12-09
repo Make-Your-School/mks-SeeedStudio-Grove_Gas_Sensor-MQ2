@@ -18,7 +18,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Gas_Sensor-MQ2_minimal.ino");
+    Serial.println("Gassensor-minimal.ino");
 }
 
 void loop() {
